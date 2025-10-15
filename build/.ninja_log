@@ -1,0 +1,23 @@
+# ninja log v7
+12	840	7821981701126330	CMakeFiles/CygamePrototype.dir/src/main.c.obj	1666f26e0768bcb6
+842	932	7821981709422529	CygamePrototype-Windows-AMD64.exe	336f785e3c9013c3
+17	124	7821983203754136	CMakeFiles/CygamePrototype.dir/src/main.c.obj	1666f26e0768bcb6
+124	208	7821983204825911	CygamePrototype-Windows-AMD64.exe	336f785e3c9013c3
+19	120	7821984802944089	CMakeFiles/CygamePrototype.dir/src/main.c.obj	1666f26e0768bcb6
+121	204	7821984803966461	CygamePrototype-Windows-AMD64.exe	336f785e3c9013c3
+3	134	7821989418806804	CMakeFiles/CygamePrototype.dir/src/main.c.obj	1666f26e0768bcb6
+134	219	7821989420122015	CygamePrototype-Windows-AMD64.exe	336f785e3c9013c3
+17	132	7821989629195910	CMakeFiles/CygamePrototype.dir/src/main.c.obj	1666f26e0768bcb6
+133	222	7821989630358400	CygamePrototype-Windows-AMD64.exe	336f785e3c9013c3
+17	131	7821992116930198	CMakeFiles/CygamePrototype.dir/src/main.c.obj	1666f26e0768bcb6
+131	215	7821992118076657	CygamePrototype-Windows-AMD64.exe	336f785e3c9013c3
+18	127	7821992691666219	CMakeFiles/CygamePrototype.dir/src/main.c.obj	1666f26e0768bcb6
+127	211	7821992692766731	CygamePrototype-Windows-AMD64.exe	336f785e3c9013c3
+19	131	7821993573834680	CMakeFiles/CygamePrototype.dir/src/main.c.obj	1666f26e0768bcb6
+131	214	7821993574964963	CygamePrototype-Windows-AMD64.exe	336f785e3c9013c3
+19	131	7821993960148863	CMakeFiles/CygamePrototype.dir/src/main.c.obj	1666f26e0768bcb6
+131	216	7821993961269411	CygamePrototype-Windows-AMD64.exe	336f785e3c9013c3
+21	140	7821994047610355	CMakeFiles/CygamePrototype.dir/src/main.c.obj	1666f26e0768bcb6
+140	231	7821994048799948	CygamePrototype-Windows-AMD64.exe	336f785e3c9013c3
+18	126	7821995250046792	CMakeFiles/CygamePrototype.dir/src/main.c.obj	1666f26e0768bcb6
+126	210	7821995251135144	CygamePrototype-Windows-AMD64.exe	336f785e3c9013c3
